@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="210mm"
+   height="297mm"
+   viewBox="0 0 793.70081 1122.5197"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
+   sodipodi:docname="title page design.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.33420998"
+     inkscape:cx="-1.4960654"
+     inkscape:cy="649.2924"
+     inkscape:window-width="1280"
+     inkscape:window-height="864"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g13" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient1"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#ff6600;stop-opacity:1;"
+         offset="0.04844179"
+         id="stop1" />
+      <stop
+         style="stop-color:#dd0066;stop-opacity:1;"
+         offset="0.39618391"
+         id="stop3" />
+      <stop
+         style="stop-color:#b4155e;stop-opacity:1;"
+         offset="0.69684714"
+         id="stop4" />
+      <stop
+         style="stop-color:#660066;stop-opacity:1;"
+         offset="1"
+         id="stop2" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient1"
+       id="radialGradient2"
+       cx="0.0042414167"
+       cy="1241.5824"
+       fx="-8.0527964"
+       fy="1222.7478"
+       r="396.8504"
+       gradientTransform="matrix(1.9999522,1.1781751e-6,-1.3152448e-6,1.9999698,-0.00262246,-1360.6026)"
+       gradientUnits="userSpaceOnUse"
+       spreadMethod="pad" />
+  </defs>
+  <g
+     inkscape:label="title page"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#f9f9f9;fill-opacity:1;stroke-width:4.53294;stroke-linecap:round;stroke-opacity:0.15;paint-order:markers fill stroke"
+       id="rect13"
+       width="793.70081"
+       height="1122.5197"
+       x="1.7763568e-15"
+       y="1.7763568e-15"
+       inkscape:label="background" />
+    <path
+       id="rect1"
+       style="fill:url(#radialGradient2);stroke-width:5.00032;stroke-linecap:round;stroke-opacity:0.15;paint-order:markers fill stroke"
+       d="M 0,831.49608 793.70081,566.92915 V 1122.5197 H 0 Z"
+       sodipodi:nodetypes="ccccc"
+       inkscape:label="bottom decoration" />
+    <g
+       id="g13"
+       inkscape:label="top texts">
+      <text
+         xml:space="preserve"
+         style="font-size:64px;line-height:1.1;font-family:C059;-inkscape-font-specification:'C059, Normal';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:5.00032;stroke-linecap:round;stroke-opacity:0.15;paint-order:markers fill stroke"
+         x="93.208282"
+         y="351.00211"
+         id="text4"
+         inkscape:label="title"><tspan
+           sodipodi:role="line"
+           id="tspan4"
+           x="93.208282"
+           y="351.00211"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:64px;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:start;text-anchor:start">Titre du document</tspan><tspan
+           sodipodi:role="line"
+           x="93.208282"
+           y="424.46613"
+           style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:64px;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:start;text-anchor:start"
+           id="tspan5">Re-titre..</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;line-height:1.1;font-family:Sans;-inkscape-font-specification:Sans;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#000000;fill-opacity:1;stroke-width:5.00032;stroke-linecap:round;stroke-opacity:0.15;paint-order:markers fill stroke"
+         x="97.224243"
+         y="128.76013"
+         id="text6"
+         inkscape:label="autors"><tspan
+           sodipodi:role="line"
+           id="tspan6"
+           x="97.224243"
+           y="128.76013"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;font-family:Sans;-inkscape-font-specification:Sans">Auteur 1</tspan><tspan
+           sodipodi:role="line"
+           x="97.224243"
+           y="181.56013"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;font-family:Sans;-inkscape-font-specification:Sans"
+           id="tspan7">Auteur 2</tspan><tspan
+           sodipodi:role="line"
+           x="97.224243"
+           y="234.36014"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:48px;font-family:Sans;-inkscape-font-specification:Sans"
+           id="tspan8">Auteur 3</tspan></text>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:47.9992px;line-height:1.1;font-family:Sans;-inkscape-font-specification:'Sans Bold';text-align:end;writing-mode:lr-tb;direction:ltr;text-anchor:end;fill:#000000;fill-opacity:1;stroke-width:5.00024;stroke-linecap:round;stroke-opacity:0.15;paint-order:markers fill stroke"
+         x="697.20813"
+         y="128.75801"
+         id="text11"
+         transform="scale(0.99998347,1.0000165)"
+         inkscape:label="date or version"><tspan
+           sodipodi:role="line"
+           x="697.20813"
+           y="128.75801"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:47.9992px;font-family:Sans;-inkscape-font-specification:'Sans Italic';text-align:end;text-anchor:end;stroke-width:5.00024"
+           id="tspan11">JJ/MM/AAAA</tspan><tspan
+           sodipodi:role="line"
+           x="697.20813"
+           y="181.55713"
+           style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:47.9992px;font-family:Sans;-inkscape-font-specification:'Sans Italic';text-align:end;text-anchor:end;stroke-width:5.00024"
+           id="tspan13">ou vX.Y.Z</tspan></text>
+    </g>
+  </g>
+</svg>
